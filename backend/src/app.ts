@@ -6,6 +6,7 @@ dotenv.config();
 
 const port = Number(process.env.PORT);
 const origin = String(process.env.ORIGIN)
+const password = String(process.env.DB_PASSWORD)
 
 async function main() {
   try {
